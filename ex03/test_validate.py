@@ -1,7 +1,6 @@
 import pytest
 from typing import Any
 from pydantic import ValidationError
-from account import Account
 from validate import valida_arquivo_json, criar_conta
 
 
