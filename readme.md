@@ -3,7 +3,7 @@
 Utilizar o comando <br>`bash http_client.sh` 
 
 ## Ex02
-Utilizar o comando <br>`bash http_server.sh`
+Utilizar os comandos:<br>`bash http_server.sh`<br>`curl localhost:8000/user.json`
 <br>
 
 ## Ex03
