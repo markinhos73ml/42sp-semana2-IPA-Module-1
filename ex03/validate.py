@@ -8,11 +8,13 @@ from pydantic import ValidationError
 
 
 def valida_arquivo_json(arquivo: str) -> bool:
+    """Valida se a string de entrada é um arquivo com extensão .json"""
     caminho = Path(arquivo)
     return caminho.suffix == ".json"
 
 
 def criar_conta(dados: Any) -> Account:
+    """Cria classe Account a partir de um json"""
     return Account.model_validate(dados)
 
 
