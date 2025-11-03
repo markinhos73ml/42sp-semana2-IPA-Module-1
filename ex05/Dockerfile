@@ -1,4 +1,4 @@
-FROM python:3.12.10-bullseye
+FROM python:3.10-alpine
 WORKDIR /
 COPY ./public /public
 COPY ./newsite /newsite
